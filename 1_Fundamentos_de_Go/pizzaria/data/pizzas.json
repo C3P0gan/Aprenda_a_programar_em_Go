@@ -1,1 +1,1 @@
-[{"id":1,"nome":"Toscana com cebola","preco":79.5},{"id":2,"nome":"Atum com queijo","preco":79.5}]
+[{"id":1,"name":"Marguerita","price":35.99,"reviews":[{"rating":5,"comment":"Awesome Pizza!"}]},{"id":2,"name":"Napolitana","price":30.99,"reviews":null}]
